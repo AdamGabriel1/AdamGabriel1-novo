@@ -8,7 +8,7 @@
 
 **`Building the future, one commit at a time`**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=Hello,+World!+👋;Welcome+to+my+GitHub+profile!;I+love+Linux+and+Open+Source;Full+Stack+development+is+my+passion;I+use+Arch,+btw!+🐧;Let's+build+something+amazing+together!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=Hello,+World!+👋;Welcome+to+my+GitHub+profile!;I+love+Linux+and+Open+Source;Full+Stack+development+is+my+passion;I+use+Arch,+btw!+🐧;Let's+build+something+amazing+together!)](https://readme-typing-svg.demolab.com)
 
 [🇧🇷 Versão em português](./README.md)
 
@@ -110,27 +110,6 @@ I study **programming languages and compilers**, **security** and **Cloud Native
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**Lumina**](https://github.com/AdamGabriel1/Lumina) | Systems language with indentation-based syntax, static typing and an LLVM backend (510 tests) | Python · C · LLVM |
-| [**Forge**](https://github.com/AdamGabriel1/Forge) | Python linter and formatter with flow analysis and baselines for legacy projects | Rust · tree-sitter |
-| [**Flow**](https://github.com/AdamGabriel1/python-apps/tree/main/Flow) | Pipeline language that transpiles to Python, with unification-based type inference | Python |
-| [**aether-core**](https://github.com/AdamGabriel1/aether-core) | C core with a stable ABI and bindings for 8 languages | C · CMake |
-| [**StockFlow**](https://github.com/AdamGabriel1/python-apps/tree/main/StockFlow) | REST API for inventory and sales with auth, PDF reports and Docker Compose | FastAPI · SQLite |
-| [**xtreino-ugd**](https://github.com/AdamGabriel1/xtreino-ugd) | Website for trainings, tournaments and rankings of the Underground clan | React · Vite · Drizzle |
-| [**bloco-de-notas**](https://github.com/AdamGabriel1/bloco-de-notas) | Android notes app, built for a mobile programming course | Kotlin · Android |
-| [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | Catalog of 365 DIO certificates, with an extraction script and a Next.js site | Next.js · Python · SQLite |
-| [**portfolio**](https://github.com/AdamGabriel1/portfolio) | Personal portfolio with projects, resume and certificates | Next.js · TypeScript · Tailwind |
-| [**facet**](https://github.com/AdamGabriel1/rust-terminal-tools/tree/main/facet) | Terminal text editor (TUI) with dashboards per file type | Rust · ratatui |
-| [**rust-system-monitor**](https://github.com/AdamGabriel1/rust-system-monitor) | System monitor with a GTK4 and libadwaita interface | Rust · GTK4 |
-| [**api-forge**](https://github.com/AdamGabriel1/go-web-services/tree/main/api-forge) | CLI that scaffolds backend projects from templates, with a TUI | Go · Bubble Tea |
-| [**devsync**](https://github.com/AdamGabriel1/go-devtools/tree/main/devsync) | Versions and syncs dotfiles across machines, with profiles and encrypted backup | Go |
-| [**envguard**](https://github.com/AdamGabriel1/go-devtools/tree/main/envguard) | Validates and protects environment variables (`.env` files) | Go |
-
----
-
 ## 📦 Monorepos
 
 I grouped small projects into themed repositories. Each folder keeps its own code and history.
@@ -141,6 +120,21 @@ I grouped small projects into themed repositories. Each folder keeps its own cod
 | [**go-devtools**](https://github.com/AdamGabriel1/go-devtools) | 6 Go CLIs: dotfiles, encrypted `.env`, log reader, SQLite migrations and more |
 | [**go-web-services**](https://github.com/AdamGabriel1/go-web-services) | 5 Go services: API gateway, URL shortener, local marketplace, backend scaffolder and study journal |
 | [**python-apps**](https://github.com/AdamGabriel1/python-apps) | 7 Python projects: Flow language, appointment scheduler, expenses, weather, SQL and inventory |
+
+## 🚀 Featured individual projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Lumina**](https://github.com/AdamGabriel1/Lumina) | Systems language with indentation-based syntax, static typing and an LLVM backend (510 tests) | Python · C · LLVM |
+| [**Forge**](https://github.com/AdamGabriel1/Forge) | Python linter and formatter with flow analysis and baselines for legacy projects | Rust · tree-sitter |
+| [**aether-core**](https://github.com/AdamGabriel1/aether-core) | C core with a stable ABI and bindings for 8 languages | C · CMake |
+| [**xtreino-ugd**](https://github.com/AdamGabriel1/xtreino-ugd) | Website for trainings, tournaments and rankings of the Underground clan | React · Vite · Drizzle |
+| [**bloco-de-notas**](https://github.com/AdamGabriel1/bloco-de-notas) | Android notes app, built for a mobile programming course | Kotlin · Android |
+| [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | Catalog of 365 DIO certificates, with an extraction script and a Next.js site | Next.js · Python · SQLite |
+| [**portfolio**](https://github.com/AdamGabriel1/portfolio) | Personal portfolio with projects, resume and certificates | Next.js · TypeScript · Tailwind |
+| [**rust-system-monitor**](https://github.com/AdamGabriel1/rust-system-monitor) | System monitor with a GTK4 and libadwaita interface | Rust · GTK4 |
+
+---
 
 ## 📊 GitHub Stats
 
