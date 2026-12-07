@@ -116,20 +116,31 @@ Estudo **compiladores e linguagens de programação**, **segurança** e **Cloud 
 |---|---|---|
 | [**Lumina**](https://github.com/AdamGabriel1/Lumina) | Linguagem de sistemas com sintaxe por indentação, tipagem estática e backend LLVM (510 testes) | Python · C · LLVM |
 | [**Forge**](https://github.com/AdamGabriel1/Forge) | Linter e formatter para Python com análise de fluxo e baseline para projetos legados | Rust · tree-sitter |
-| [**Flow**](https://github.com/AdamGabriel1/Flow) | Linguagem de pipelines que transpila para Python, com inferência de tipos por unificação | Python |
+| [**Flow**](https://github.com/AdamGabriel1/python-apps/tree/main/Flow) | Linguagem de pipelines que transpila para Python, com inferência de tipos por unificação | Python |
 | [**aether-core**](https://github.com/AdamGabriel1/aether-core) | Núcleo em C com ABI estável e bindings para 8 linguagens | C · CMake |
-| [**StockFlow**](https://github.com/AdamGabriel1/StockFlow) | API REST de estoque e vendas com autenticação, PDFs e Docker Compose | FastAPI · SQLite |
+| [**StockFlow**](https://github.com/AdamGabriel1/python-apps/tree/main/StockFlow) | API REST de estoque e vendas com autenticação, PDFs e Docker Compose | FastAPI · SQLite |
 | [**xtreino-ugd**](https://github.com/AdamGabriel1/xtreino-ugd) | Site de xtreinos, campeonatos e rankings do clã Underground | React · Vite · Drizzle |
 | [**bloco-de-notas**](https://github.com/AdamGabriel1/bloco-de-notas) | App Android de notas, feito na disciplina de Programação para Dispositivos Móveis | Kotlin · Android |
 | [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | Catálogo de 365 certificados da DIO, com script de extração e site em Next.js | Next.js · Python · SQLite |
 | [**portfolio**](https://github.com/AdamGabriel1/portfolio) | Portfólio pessoal com projetos, currículo e certificados | Next.js · TypeScript · Tailwind |
-| [**facet**](https://github.com/AdamGabriel1/facet) | Editor de texto para terminal (TUI) com dashboards por tipo de arquivo | Rust · ratatui |
+| [**facet**](https://github.com/AdamGabriel1/rust-terminal-tools/tree/main/facet) | Editor de texto para terminal (TUI) com dashboards por tipo de arquivo | Rust · ratatui |
 | [**rust-system-monitor**](https://github.com/AdamGabriel1/rust-system-monitor) | Monitor de sistema com interface GTK4 e libadwaita | Rust · GTK4 |
-| [**api-forge**](https://github.com/AdamGabriel1/api-forge) | CLI que gera a estrutura de backends a partir de templates, com TUI | Go · Bubble Tea |
-| [**devsync**](https://github.com/AdamGabriel1/devsync) | Versiona e sincroniza dotfiles entre máquinas, com perfis e backup criptografado | Go |
-| [**envguard**](https://github.com/AdamGabriel1/envguard) | Valida e protege variáveis de ambiente (arquivos `.env`) | Go |
+| [**api-forge**](https://github.com/AdamGabriel1/go-web-services/tree/main/api-forge) | CLI que gera a estrutura de backends a partir de templates, com TUI | Go · Bubble Tea |
+| [**devsync**](https://github.com/AdamGabriel1/go-devtools/tree/main/devsync) | Versiona e sincroniza dotfiles entre máquinas, com perfis e backup criptografado | Go |
+| [**envguard**](https://github.com/AdamGabriel1/go-devtools/tree/main/envguard) | Valida e protege variáveis de ambiente (arquivos `.env`) | Go |
 
 ---
+
+## 📦 Monorepos
+
+Agrupei projetos pequenos em repositórios temáticos. Cada pasta mantém seu código e seu histórico.
+
+| Monorepo | Conteúdo |
+|---|---|
+| [**rust-terminal-tools**](https://github.com/AdamGabriel1/rust-terminal-tools) | 8 ferramentas de terminal em Rust: editor TUI, Git, SQL sobre CSV, Pomodoro, snippets e mais |
+| [**go-devtools**](https://github.com/AdamGabriel1/go-devtools) | 6 CLIs em Go: dotfiles, `.env` criptografado, logs, migrações SQLite e mais |
+| [**go-web-services**](https://github.com/AdamGabriel1/go-web-services) | 5 serviços em Go: gateway de API, encurtador de URLs, marketplace local, gerador de backends e diário de estudos |
+| [**python-apps**](https://github.com/AdamGabriel1/python-apps) | 7 projetos em Python: linguagem Flow, agenda, gastos, clima, SQL e estoque |
 
 ## 📊 Estatísticas GitHub
 

@@ -116,20 +116,31 @@ I study **programming languages and compilers**, **security** and **Cloud Native
 |---|---|---|
 | [**Lumina**](https://github.com/AdamGabriel1/Lumina) | Systems language with indentation-based syntax, static typing and an LLVM backend (510 tests) | Python · C · LLVM |
 | [**Forge**](https://github.com/AdamGabriel1/Forge) | Python linter and formatter with flow analysis and baselines for legacy projects | Rust · tree-sitter |
-| [**Flow**](https://github.com/AdamGabriel1/Flow) | Pipeline language that transpiles to Python, with unification-based type inference | Python |
+| [**Flow**](https://github.com/AdamGabriel1/python-apps/tree/main/Flow) | Pipeline language that transpiles to Python, with unification-based type inference | Python |
 | [**aether-core**](https://github.com/AdamGabriel1/aether-core) | C core with a stable ABI and bindings for 8 languages | C · CMake |
-| [**StockFlow**](https://github.com/AdamGabriel1/StockFlow) | REST API for inventory and sales with auth, PDF reports and Docker Compose | FastAPI · SQLite |
+| [**StockFlow**](https://github.com/AdamGabriel1/python-apps/tree/main/StockFlow) | REST API for inventory and sales with auth, PDF reports and Docker Compose | FastAPI · SQLite |
 | [**xtreino-ugd**](https://github.com/AdamGabriel1/xtreino-ugd) | Website for trainings, tournaments and rankings of the Underground clan | React · Vite · Drizzle |
 | [**bloco-de-notas**](https://github.com/AdamGabriel1/bloco-de-notas) | Android notes app, built for a mobile programming course | Kotlin · Android |
 | [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | Catalog of 365 DIO certificates, with an extraction script and a Next.js site | Next.js · Python · SQLite |
 | [**portfolio**](https://github.com/AdamGabriel1/portfolio) | Personal portfolio with projects, resume and certificates | Next.js · TypeScript · Tailwind |
-| [**facet**](https://github.com/AdamGabriel1/facet) | Terminal text editor (TUI) with dashboards per file type | Rust · ratatui |
+| [**facet**](https://github.com/AdamGabriel1/rust-terminal-tools/tree/main/facet) | Terminal text editor (TUI) with dashboards per file type | Rust · ratatui |
 | [**rust-system-monitor**](https://github.com/AdamGabriel1/rust-system-monitor) | System monitor with a GTK4 and libadwaita interface | Rust · GTK4 |
-| [**api-forge**](https://github.com/AdamGabriel1/api-forge) | CLI that scaffolds backend projects from templates, with a TUI | Go · Bubble Tea |
-| [**devsync**](https://github.com/AdamGabriel1/devsync) | Versions and syncs dotfiles across machines, with profiles and encrypted backup | Go |
-| [**envguard**](https://github.com/AdamGabriel1/envguard) | Validates and protects environment variables (`.env` files) | Go |
+| [**api-forge**](https://github.com/AdamGabriel1/go-web-services/tree/main/api-forge) | CLI that scaffolds backend projects from templates, with a TUI | Go · Bubble Tea |
+| [**devsync**](https://github.com/AdamGabriel1/go-devtools/tree/main/devsync) | Versions and syncs dotfiles across machines, with profiles and encrypted backup | Go |
+| [**envguard**](https://github.com/AdamGabriel1/go-devtools/tree/main/envguard) | Validates and protects environment variables (`.env` files) | Go |
 
 ---
+
+## 📦 Monorepos
+
+I grouped small projects into themed repositories. Each folder keeps its own code and history.
+
+| Monorepo | Contents |
+|---|---|
+| [**rust-terminal-tools**](https://github.com/AdamGabriel1/rust-terminal-tools) | 8 Rust terminal tools: TUI editor, Git shortcuts, SQL over CSV, Pomodoro, snippets and more |
+| [**go-devtools**](https://github.com/AdamGabriel1/go-devtools) | 6 Go CLIs: dotfiles, encrypted `.env`, log reader, SQLite migrations and more |
+| [**go-web-services**](https://github.com/AdamGabriel1/go-web-services) | 5 Go services: API gateway, URL shortener, local marketplace, backend scaffolder and study journal |
+| [**python-apps**](https://github.com/AdamGabriel1/python-apps) | 7 Python projects: Flow language, appointment scheduler, expenses, weather, SQL and inventory |
 
 ## 📊 GitHub Stats
 
