@@ -10,6 +10,8 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=Olá,+Mundo!+👋;Bem-vindo+ao+meu+perfil+GitHub!;Eu+amo+Linux+e+Código+Aberto;Desenvolvimento+FullStack+é+minha+paixão;I+use+Arch,+btw!+🐧;Vamos+construir+algo+incrível+juntos!)](https://readme-typing-svg.demolab.com)
 
+**Meus sites:** [Portfólio](https://adamgabriel1.github.io/portfolio-completo/) · [Blog](https://adamgabriel1.github.io/blog/) · [Microsite da pesquisa](https://adamgabriel1.github.io/projeto-nix-showcase/) · [Catálogo de certificados](https://adamgabriel1.github.io/portfolio-completo/)
+
 [🇺🇸 English version](./README_en.md)
 
 </div>
@@ -19,14 +21,29 @@
 ## 🚀 Olá, sou Adam
 
 **Desenvolvedor Full Stack** com foco em **Python, TypeScript, Go e Linux**.
-Técnico em Informática, entusiasta de Arch Linux e de automação com scripts.
+Técnico em Informática pelo **IFAM Campus Maués**, entusiasta de Arch Linux e de automação com scripts.
 Estudo **compiladores e linguagens de programação**, **segurança** e **Cloud Native**.
 
 - 🔭 **Trabalhando em:** aplicações web, APIs REST e ferramentas de desenvolvimento
 - 🌱 **Aprendendo:** Rust, Lua, internals de compiladores, sistemas Linux e práticas de DevSecOps
 - 🖥️ **Gosto de:** Next.js para fullstack, Go para backend e interfaces de terminal (TUI), e C#
-- 💬 **Pergunte-me sobre:** Linux, Docker, arquitetura backend, compiladores ou qualquer coisa tech
+- 💬 **Pergunte-me sobre:** Linux, NixOS, Docker, arquitetura backend, compiladores ou qualquer coisa tech
 - ⚡ **Curiosidade:** automatizo o que for repetitivo, geralmente com Bash ou Python
+
+---
+
+## 🔬 Pesquisa em destaque
+
+**Otimização do Gerenciamento de Ambientes de TI em Instituições de Ensino com NixOS e Nix Flakes**
+(PCCT — Técnico em Informática de Nível Médio na Forma Integrada, IFAM Campus Maués, 2025)
+
+- **Autores:** Adam Gabriel Garcia de Souza, João Eduardo dos Santos Monteiro e Samuel Kauã Pinheiro dos Santos
+- **Orientador:** Prof. Dr. Yuri Freitas Assayag
+- **Resumo:** estudo de caso no laboratório do IFAM Campus Maués que mostra **redução de 85,7% no tempo de provisionamento** (de 840 min no processo manual para 120 min com NixOS) e recuperação de falhas em **5–10 minutos** com rollback atômico.
+
+[![Microsite](https://img.shields.io/badge/Microsite_da_pesquisa-0A84FF?style=for-the-badge&logo=safari&logoColor=white)](https://adamgabriel1.github.io/projeto-nix-showcase/)
+[![projeto-nix](https://img.shields.io/badge/Reposit%C3%B3rio_projeto--nix-5277C3?style=for-the-badge&logo=nixos&logoColor=white)](https://github.com/AdamGabriel1/projeto-nix)
+[![PDF](https://img.shields.io/badge/PDF_do_PCCT-DB2763?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://adamgabriel1.github.io/projeto-nix-showcase/pdf/PCCT-Versao-Final.pdf)
 
 ---
 
@@ -93,6 +110,16 @@ Estudo **compiladores e linguagens de programação**, **segurança** e **Cloud 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![LLVM](https://img.shields.io/badge/LLVM-262D3A?style=for-the-badge&logo=llvm&logoColor=white)
 
+### 🔬 Pesquisa & Infraestrutura (PCCT)
+
+![NixOS](https://img.shields.io/badge/NixOS-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
+![Nix](https://img.shields.io/badge/Nix-5277C3?style=for-the-badge&logo=nix&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Shell/Bash](https://img.shields.io/badge/Shell%2FBash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![IaC](https://img.shields.io/badge/IaC-0A84FF?style=for-the-badge&logo=terraform&logoColor=white)
+![DevOps](https://img.shields.io/badge/DevOps-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
 ### 🗄️ Banco de Dados
 
 ![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -121,18 +148,29 @@ Agrupei projetos pequenos em repositórios temáticos. Cada pasta mantém seu c�
 | [**go-web-services**](https://github.com/AdamGabriel1/go-web-services) | 5 serviços em Go: gateway de API, encurtador de URLs, marketplace local, gerador de backends e diário de estudos |
 | [**python-apps**](https://github.com/AdamGabriel1/python-apps) | 7 projetos em Python: linguagem Flow, agenda, gastos, clima, SQL e estoque |
 
-## 🚀 Projetos individuais em destaque
+## 🚀 Projetos em destaque
+
+A vitrine do meu GitHub hoje gira em torno de **4 repositórios** (perfil, blog, portfólio e microsite da pesquisa), com o `projeto-nix`, o `portfolio-dio` e o `portfolio-completo` como repos de apoio.
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| [**Lumina**](https://github.com/AdamGabriel1/Lumina) | Linguagem de sistemas com sintaxe por indentação, tipagem estática e backend LLVM (510 testes) | Python · C · LLVM |
-| [**Forge**](https://github.com/AdamGabriel1/Forge) | Linter e formatter para Python com análise de fluxo e baseline para projetos legados | Rust · tree-sitter |
-| [**aether-core**](https://github.com/AdamGabriel1/aether-core) | Núcleo em C com ABI estável e bindings para 8 linguagens | C · CMake |
-| [**xtreino-ugd**](https://github.com/AdamGabriel1/xtreino-ugd) | Site de xtreinos, campeonatos e rankings do clã Underground | React · Vite · Drizzle |
-| [**bloco-de-notas**](https://github.com/AdamGabriel1/bloco-de-notas) | App Android de notas, feito na disciplina de Programação para Dispositivos Móveis | Kotlin · Android |
-| [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | Catálogo de 365 certificados da DIO, com script de extração e site em Next.js | Next.js · Python · SQLite |
-| [**portfolio**](https://github.com/AdamGabriel1/portfolio) | Portfólio pessoal com projetos, currículo e certificados | Next.js · TypeScript · Tailwind |
-| [**rust-system-monitor**](https://github.com/AdamGabriel1/rust-system-monitor) | Monitor de sistema com interface GTK4 e libadwaita | Rust · GTK4 |
+| [**projeto-nix-showcase**](https://adamgabriel1.github.io/projeto-nix-showcase/) | Microsite da pesquisa (PCCT): contexto, metodologia, resultados com gráficos e PDF | HTML · CSS · JS · SVG |
+| [**blog**](https://adamgabriel1.github.io/blog/) | Blog estático sobre IaC, NixOS e DevOps na educação, fiel ao PCCT | HTML · CSS · JS |
+| [**projeto-nix**](https://github.com/AdamGabriel1/projeto-nix) | Infraestrutura NixOS + Flakes dos laboratórios (Apêndice A do PCCT) | NixOS · Nix · Bash |
+| [**portfolio-dio**](https://github.com/AdamGabriel1/portfolio-dio) | Instância do template do portfólio, focada nos 365 certificados da DIO | HTML · CSS · JS |
+| [**portfolio-completo**](https://github.com/AdamGabriel1/portfolio-completo) | Portfólio e catálogo de 641 certificados; hospeda os PDFs linkados pelo portfólio | HTML · CSS · JS |
+
+<details>
+<summary>📦 <strong>Outros repositórios</strong> (fora da vitrine, mas vivos)</summary>
+
+[Lumina](https://github.com/AdamGabriel1/Lumina) — linguagem de sistemas com backend LLVM ·
+[Forge](https://github.com/AdamGabriel1/Forge) — linter/formatter para Python ·
+[aether-core](https://github.com/AdamGabriel1/aether-core) — núcleo em C com ABI estável ·
+[xtreino-ugd](https://github.com/AdamGabriel1/xtreino-ugd) — site de xtreinos e rankings ·
+[bloco-de-notas](https://github.com/AdamGabriel1/bloco-de-notas) — app Android de notas ·
+[rust-system-monitor](https://github.com/AdamGabriel1/rust-system-monitor) — monitor de sistema em GTK4
+
+</details>
 
 ---
 
@@ -177,7 +215,9 @@ Pacotes: pacman (AUR com paru/yay)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-gabriel-b9479b2a6/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adamgabriel289@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=vercel&logoColor=black)](https://github.com/AdamGabriel1/portfolio)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0A84FF?style=for-the-badge&logo=vercel&logoColor=white)](https://adamgabriel1.github.io/portfolio-completo/)
+[![Blog](https://img.shields.io/badge/Blog-FE4A49?style=for-the-badge&logo=rss&logoColor=white)](https://adamgabriel1.github.io/blog/)
+[![Pesquisa](https://img.shields.io/badge/Microsite_da_Pesquisa-5277C3?style=for-the-badge&logo=nixos&logoColor=white)](https://adamgabriel1.github.io/projeto-nix-showcase/)
 
 </div>
 
